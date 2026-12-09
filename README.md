@@ -1,6 +1,7 @@
 # Predição de Evasão no Ensino Superior — Pipeline Preditivo (UCI ID 697)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/pedrodavi120/modelo-preditivo-fcd/blob/main/notebooks/modelo_preditivo_evasao_ufrn.ipynb)
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://modelo-preditivo-fcd-fjzlfzehfemjz3atflf9fj.streamlit.app/)
 
 | Identificação Acadêmica | |
 | --- | --- |
